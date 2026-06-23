@@ -1,0 +1,16 @@
+.tarjeta-premium {
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid rgba(68, 71, 72, 0.2);
+}
+
+.tarjeta-premium:hover {
+    transform: translateY(-10px);
+    border-color: rgba(200, 198, 197, 0.4);
+    box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.7);
+}
+
+.panel-cristal {
+    background: rgba(30, 32, 32, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}

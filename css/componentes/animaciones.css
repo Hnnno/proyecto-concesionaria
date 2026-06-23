@@ -1,0 +1,26 @@
+.animar-entrada {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.animar-entrada.activo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.retraso-100 {
+    transition-delay: 100ms;
+}
+
+.retraso-200 {
+    transition-delay: 200ms;
+}
+
+.retraso-300 {
+    transition-delay: 300ms;
+}
+
+.retraso-400 {
+    transition-delay: 400ms;
+}

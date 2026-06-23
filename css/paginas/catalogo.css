@@ -1,0 +1,29 @@
+.panel-cristal-catalogo {
+    background: rgba(36, 36, 36, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(142, 145, 146, 0.2);
+}
+
+.tarjeta-vehiculo {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tarjeta-vehiculo:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 30px rgba(227, 24, 55, 0.15);
+}
+
+.tarjeta-vehiculo:hover .imagen-vehiculo {
+    filter: grayscale(0%);
+}
+
+.imagen-vehiculo {
+    transition: filter 0.5s ease;
+    filter: grayscale(40%);
+}
+
+.favorito-activo .material-symbols-outlined {
+    font-variation-settings: 'FILL' 1;
+    color: #E31837;
+}

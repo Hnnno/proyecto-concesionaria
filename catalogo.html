@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Inventario - Velocidad Elite</title>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/config/configuracion-tailwind.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/componentes/navegacion.css" />
+<link rel="stylesheet" href="css/componentes/hero.css" />
+<link rel="stylesheet" href="css/componentes/animaciones.css" />
+<link rel="stylesheet" href="css/paginas/catalogo.css" />
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col font-body-md antialiased selection:bg-tertiary selection:text-on-tertiary">
+<!-- Barra de navegación -->
+<nav class="bg-surface/80 backdrop-blur-md sticky top-0 border-b border-outline-variant/30 shadow-sm z-50">
+<div class="flex justify-between items-center w-full px-gutter py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-black tracking-tighter text-on-surface" href="index.html">VELOCIDAD ELITE</a>
+<ul class="hidden md:flex items-center gap-8">
+<li><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-high/50 transition-all duration-300 px-3 py-2 rounded-DEFAULT active:scale-95" href="index.html">Inicio</a></li>
+<li><a class="font-label-caps text-label-caps text-brand-red enlace-nav-activo px-3 py-2 active:scale-95" href="catalogo.html">Inventario</a></li>
+<li><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-high/50 transition-all duration-300 px-3 py-2 rounded-DEFAULT active:scale-95" href="servicios.html">Servicios</a></li>
+<li><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-high/50 transition-all duration-300 px-3 py-2 rounded-DEFAULT active:scale-95" href="contacto.html">Contacto</a></li>
+</ul>
+<div class="flex items-center gap-4">
+<a class="hidden md:inline-flex items-center justify-center px-6 py-3 bg-brand-red text-white font-label-caps text-label-caps tracking-widest hover:bg-on-tertiary transition-colors rounded-DEFAULT uppercase" href="servicios.html#cita">
+                    Prueba de Manejo
+                </a>
+<button class="md:hidden text-on-surface p-2" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-movil-boton>
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<div id="menu-movil" class="hidden md:hidden flex-col gap-4 px-gutter py-6 bg-surface border-t border-outline-variant/20" data-menu-movil-panel>
+<a class="font-label-caps text-label-caps text-on-surface-variant" href="index.html">Inicio</a>
+<a class="font-label-caps text-label-caps text-brand-red enlace-nav-activo" href="catalogo.html">Inventario</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant" href="servicios.html">Servicios</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant" href="contacto.html">Contacto</a>
+</div>
+</nav>
+<!-- Hero dinámico -->
+<section class="relative h-[60vh] min-h-[400px] w-full overflow-hidden">
+<img alt="Showroom de Lujo" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6VpEi1UFj_zsZge5isnh6JxiBC6WsbPkaSqr4Kol4JgJ3VP_ftcB9vql2BpKC4NUdI807B--8yThOaepccASoe-Z-ir8Oq4P8JtsqxUS4hRMjKKOksm6ps8Ke2UtTM8LJzJASpHKCfUGHSD_dZAlyz1ySBRrXrBJA2FS4lXN_kF7f8Bj3KzvM_max968aZg8qn60nS4gTQb-eVZilLTEjAwfEaNJaXABRUZHLdk3hj5fkRrOhe0auUDA7zx2WOwQdglxvKiZT"/>
+<div class="absolute inset-0 superposicion-hero flex items-center">
+<div class="max-w-container-max mx-auto px-gutter w-full">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-brand-red mb-4 block tracking-[0.3em] uppercase">Excelencia en Movimiento</span>
+<h1 class="font-headline-display text-4xl md:text-6xl lg:text-7xl font-black text-on-surface mb-6 leading-tight">MÁQUINAS DE <br/>PRECISIÓN</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">Nuestra colección curada de vehículos exóticos representa el pináculo de la ingeniería automotriz y el diseño vanguardista.</p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-brand-red text-white px-8 py-4 font-label-caps text-label-caps tracking-widest hover:bg-on-tertiary transition-all" href="#inventory-grid">Explorar Catálogo</a>
+<button class="border border-outline text-on-surface px-8 py-4 font-label-caps text-label-caps tracking-widest hover:bg-surface-bright transition-all" type="button">Ver Galería</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contenido principal -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-gutter py-12 md:py-24" id="inventory-grid">
+<div class="flex flex-col lg:flex-row gap-gutter">
+<!-- Panel de filtros -->
+<aside class="w-full lg:w-1/4 flex-shrink-0">
+<div class="panel-cristal-catalogo p-6 rounded-xl sticky top-24">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline-md text-headline-md text-xl">Filtros</h2>
+<span class="material-symbols-outlined text-outline">tune</span>
+</div>
+<div class="space-y-6">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-3 uppercase">Marca</label>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox h-4 w-4 bg-transparent border-outline text-brand-red focus:ring-brand-red focus:ring-offset-background rounded-sm" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Porsche</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox h-4 w-4 bg-transparent border-outline text-brand-red focus:ring-brand-red focus:ring-offset-background rounded-sm" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">McLaren</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox h-4 w-4 bg-transparent border-outline text-brand-red focus:ring-brand-red focus:ring-offset-background rounded-sm" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Ferrari</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox h-4 w-4 bg-transparent border-outline text-brand-red focus:ring-brand-red focus:ring-offset-background rounded-sm" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Lamborghini</span>
+</label>
+</div>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-3 uppercase">Año</label>
+<select class="w-full bg-surface-container border-b border-outline-variant focus:border-brand-red focus:ring-0 text-on-surface font-body-md py-2 px-0 transition-colors">
+<option value="">Todos los años</option>
+<option value="2024">2024</option>
+<option value="2023">2023</option>
+<option value="2022">2022</option>
+<option value="2021">2021</option>
+</select>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-3 uppercase">Rango de Precio</label>
+<div class="space-y-4">
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center text-outline">$</span>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-brand-red focus:ring-0 text-on-surface font-body-md py-2 pl-6 transition-colors placeholder-outline" placeholder="Min" type="number"/>
+</div>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center text-outline">$</span>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-brand-red focus:ring-0 text-on-surface font-body-md py-2 pl-6 transition-colors placeholder-outline" placeholder="Max" type="number"/>
+</div>
+</div>
+</div>
+<button class="w-full py-3 bg-brand-red text-white font-label-caps text-label-caps tracking-widest hover:bg-on-tertiary transition-colors rounded-DEFAULT uppercase shadow-lg shadow-brand-red/20" type="button">
+                            Aplicar Filtros
+                        </button>
+</div>
+</div>
+</aside>
+<!-- Grilla principal -->
+<div class="w-full lg:w-3/4 flex flex-col gap-8">
+<div class="relative w-full group animar-entrada">
+<span class="material-symbols-outlined absolute inset-y-0 left-0 flex items-center pl-4 text-outline group-focus-within:text-brand-red transition-colors">search</span>
+<input class="w-full bg-surface-container-high border border-outline-variant focus:border-brand-red focus:ring-1 focus:ring-brand-red text-on-surface font-body-md py-4 pl-12 pr-4 rounded-lg transition-all shadow-sm" placeholder="Buscar por modelo, marca o característica..." type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Vehículo 1 -->
+<article class="animar-entrada tarjeta-vehiculo bg-surface-container rounded-xl overflow-hidden border border-outline-variant/20 hover:border-brand-red/40 group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Porsche 911 GT3 RS" class="imagen-vehiculo w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJUQw6MFgYjq5WffZyq36DnaMsOSsgiuHplLno8-ZEPJ0UBxQZmqyTD0kJcBooPzYHP6UMq6n2vgck5HOQSdbw61elYWn8RrabA7aZMKMnwv2or9gA_OQBBa0QVlMbYHy9XKEU8RpRIZ4w0VYCK4z81mpjATPt-1Lw91RewwwSnF0iEWhD48-gFYxUhOwY0hDJYAN4_2BLe-yNWKx1lXltuZuT3XUdvJvJdvhS95-LRFLyfTTmHSwknyqEnzvrwsRvri0xYQLv"/>
+<div class="absolute top-4 left-4">
+<span class="bg-brand-red text-white font-label-caps text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest">NUEVO</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-2xl text-on-surface tracking-tight group-hover:text-brand-red transition-colors">Porsche 911 GT3 RS</h3>
+<button class="text-outline hover:text-brand-red transition-colors" type="button" aria-pressed="false" aria-label="Agregar a favoritos" data-favorito>
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<p class="font-price-display text-price-display text-on-surface mb-6">$314,000</p>
+<div class="grid grid-cols-2 gap-y-4 mb-6 text-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-1">Año</span>
+<span class="font-body-md text-on-surface">2024</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-1">Kilometraje</span>
+<span class="font-body-md text-on-surface">0 km</span>
+</div>
+</div>
+<button class="w-full py-3 border border-outline text-on-surface font-label-caps text-label-caps tracking-widest group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all rounded-DEFAULT uppercase" type="button">
+                                Ver Detalles
+                            </button>
+</div>
+</article>
+<!-- Vehículo 2 -->
+<article class="animar-entrada retraso-100 tarjeta-vehiculo bg-surface-container rounded-xl overflow-hidden border border-outline-variant/20 hover:border-brand-red/40 group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Ferrari F8 Tributo" class="imagen-vehiculo w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3qE55FeRoNxp3YS5t_k3zl2FaSNapynCCvSWsqRTBSJyQ7qDbYnWyV3wtU3oozPMZILcQmtQpr1eTsxoVqWCNl_C-dGDoCNGjqZZV9E_pLPYMLZMX9ko-Jrlxp9-NdTg9a8VJkImej3SCrFgFATx3Xv8sWnPLITTdatiSX5U0Dl2p9LOqoXnJ_uiEst8XuldeHSDcMBFhHoxsQNOnjcP_At-iSwaaeJFMLLkKxrt2VNoNkdvisxAFi3RH1b5mEB0DSGDKhZxb"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-2xl text-on-surface tracking-tight group-hover:text-brand-red transition-colors">Ferrari F8 Tributo</h3>
+<button class="text-outline hover:text-brand-red transition-colors" type="button" aria-pressed="false" aria-label="Agregar a favoritos" data-favorito>
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<p class="font-price-display text-price-display text-on-surface mb-6">$290,500</p>
+<div class="grid grid-cols-2 gap-y-4 mb-6 text-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-1">Año</span>
+<span class="font-body-md text-on-surface">2022</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-1">Kilometraje</span>
+<span class="font-body-md text-on-surface">4,500 km</span>
+</div>
+</div>
+<button class="w-full py-3 border border-outline text-on-surface font-label-caps text-label-caps tracking-widest group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all rounded-DEFAULT uppercase" type="button">
+                                Ver Detalles
+                            </button>
+</div>
+</article>
+<!-- Vehículo 3 -->
+<article class="animar-entrada retraso-200 tarjeta-vehiculo bg-surface-container rounded-xl overflow-hidden border border-outline-variant/20 hover:border-brand-red/40 group">
+<div class="relative h-64 overflow-hidden">
+<img alt="McLaren 720S" class="imagen-vehiculo w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrLWwonWCpfLi84q_9FV7fpvz4H2j5267rMRAEON8TUDCwhGClaPlKpZfO2_ep7DigP99hYPJNHB6JNGoTMZEnfR-ysGCNAQIcS6P9luaHOCfNHAi79Qyo-J_glmpWLIFMOjVksBSrkrRs7Q6GTYjqDE0DDHPgfMfXDytSQf2dQSiSEyYP5j9OuN8IBQd5e6IObb4bGfqYzi2M_fUYOQ0FwJ2Bj_cwTq-cSBg0OvUTiL7Y-yIFNNvZWXvD8lzK4LIg2b9KB860"/>
+<div class="absolute top-4 left-4">
+<span class="bg-on-surface-variant/80 backdrop-blur-sm text-white font-label-caps text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest">RESERVADO</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-2xl text-on-surface tracking-tight group-hover:text-brand-red transition-colors">McLaren 720S</h3>
+<button class="text-outline hover:text-brand-red transition-colors" type="button" aria-pressed="false" aria-label="Agregar a favoritos" data-favorito>
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<p class="font-price-display text-price-display text-on-surface mb-6">$305,000</p>
+<div class="grid grid-cols-2 gap-y-4 mb-6 text-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-1">Año</span>
+<span class="font-body-md text-on-surface">2023</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-1">Kilometraje</span>
+<span class="font-body-md text-on-surface">1,200 km</span>
+</div>
+</div>
+<button class="w-full py-3 border border-outline text-on-surface font-label-caps text-label-caps tracking-widest group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all rounded-DEFAULT uppercase" type="button">
+                                Ver Detalles
+                            </button>
+</div>
+</article>
+<!-- Vehículo 4 -->
+<article class="animar-entrada retraso-300 tarjeta-vehiculo bg-surface-container rounded-xl overflow-hidden border border-outline-variant/20 hover:border-brand-red/40 group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Lamborghini Huracán EVO" class="imagen-vehiculo w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfFnPuQd_Av8stBDI8cp-hkr5ynb1tXMMqpBs0HT0gIJ6nFF1RH2A5q75InzmBur622rANUuQ_IB06OyECjhAGL3ETYl8-ootGRM48GgxH-Qv7g4OYLwVshpYIn8bT1Xk0lPrG2XJMRes35QnxiJxPACSxDwuMYeocVowriQgOmfBATYU3G_QFE3ACvtdgH6hmT5sJTY-8Be-HHZjIYyEK4fNELsk1_SUW_313dKKOXwrlGwj_XPPloQSOJVevsG788Z-u7Fc9"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-2xl text-on-surface tracking-tight group-hover:text-brand-red transition-colors">Lamborghini Huracán EVO</h3>
+<button class="text-outline hover:text-brand-red transition-colors" type="button" aria-pressed="false" aria-label="Agregar a favoritos" data-favorito>
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<p class="font-price-display text-price-display text-on-surface mb-6">$285,900</p>
+<div class="grid grid-cols-2 gap-y-4 mb-6 text-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-1">Año</span>
+<span class="font-body-md text-on-surface">2021</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-1">Kilometraje</span>
+<span class="font-body-md text-on-surface">8,900 km</span>
+</div>
+</div>
+<button class="w-full py-3 border border-outline text-on-surface font-label-caps text-label-caps tracking-widest group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all rounded-DEFAULT uppercase" type="button">
+                                Ver Detalles
+                            </button>
+</div>
+</article>
+</div>
+<!-- Paginación -->
+<div class="flex justify-center items-center gap-2 mt-8 animar-entrada">
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded hover:border-brand-red hover:text-brand-red transition-colors text-on-surface-variant" type="button">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center border border-brand-red bg-surface-container-high rounded text-brand-red font-body-md" type="button">1</button>
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded hover:border-brand-red hover:text-brand-red transition-colors text-on-surface-variant font-body-md" type="button">2</button>
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded hover:border-brand-red hover:text-brand-red transition-colors text-on-surface-variant font-body-md" type="button">3</button>
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded hover:border-brand-red hover:text-brand-red transition-colors text-on-surface-variant" type="button">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Testimonios -->
+<section class="bg-surface-container-low py-section-gap-desktop">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 animar-entrada">
+<span class="font-label-caps text-label-caps text-brand-red tracking-[0.2em] mb-4 block">EXPERIENCIAS ELITE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">La Satisfacción de Nuestros Clientes</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="animar-entrada panel-cristal-catalogo p-8 rounded-xl">
+<div class="flex gap-1 text-brand-red mb-4">
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+</div>
+<p class="font-body-md italic text-on-surface mb-6">"El proceso de adquisición de mi 911 GT3 fue impecable. Desde la atención personalizada hasta la entrega, Velocidad Elite superó todas mis expectativas."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center font-bold text-brand-red">RC</div>
+<div>
+<p class="font-label-caps text-sm font-bold text-on-surface">Ricardo Casares</p>
+<p class="font-label-caps text-[10px] text-on-surface-variant">Cliente Propietario</p>
+</div>
+</div>
+</div>
+<div class="animar-entrada retraso-100 panel-cristal-catalogo p-8 rounded-xl">
+<div class="flex gap-1 text-brand-red mb-4">
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+</div>
+<p class="font-body-md italic text-on-surface mb-6">"Encontrar un lugar que entienda la pasión por los superdeportivos es difícil. Aquí no solo venden autos, venden una experiencia de estilo de vida completa."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center font-bold text-brand-red">AV</div>
+<div>
+<p class="font-label-caps text-sm font-bold text-on-surface">Alejandro Villalobos</p>
+<p class="font-label-caps text-[10px] text-on-surface-variant">Coleccionista</p>
+</div>
+</div>
+</div>
+<div class="animar-entrada retraso-200 panel-cristal-catalogo p-8 rounded-xl">
+<div class="flex gap-1 text-brand-red mb-4">
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+<span class="material-symbols-outlined icono-relleno">star</span>
+</div>
+<p class="font-body-md italic text-on-surface mb-6">"Increíble transparencia en el historial de cada vehículo. La confianza que brindan es lo que me hizo decidirme por mi primer Ferrari."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center font-bold text-brand-red">SF</div>
+<div>
+<p class="font-label-caps text-sm font-bold text-on-surface">Sofía Fernández</p>
+<p class="font-label-caps text-[10px] text-on-surface-variant">Cliente Particular</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pie de página -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-section-gap-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<span class="font-headline-md text-headline-md font-black text-on-surface tracking-tighter">VELOCIDAD ELITE</span>
+<p class="font-label-caps text-label-caps text-on-surface-variant text-sm mt-4">
+                    © 2024 Velocidad Elite. Todos los derechos reservados. Ingeniería de Alto Rendimiento.
+                </p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-col md:flex-row justify-end gap-8 md:gap-16">
+<ul class="flex flex-col gap-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-brand-red hover:translate-x-1 transition-transform duration-200 inline-block focus:ring-1 focus:ring-tertiary outline-none rounded" href="#">Aviso de Privacidad</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-brand-red hover:translate-x-1 transition-transform duration-200 inline-block focus:ring-1 focus:ring-tertiary outline-none rounded" href="#">Términos de Servicio</a></li>
+</ul>
+<ul class="flex flex-col gap-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-brand-red hover:translate-x-1 transition-transform duration-200 inline-block focus:ring-1 focus:ring-tertiary outline-none rounded" href="#">Financiamiento</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-brand-red hover:translate-x-1 transition-transform duration-200 inline-block focus:ring-1 focus:ring-tertiary outline-none rounded" href="#">Ubicaciones</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script type="module" src="js/principal.js"></script>
+</body>
+</html>

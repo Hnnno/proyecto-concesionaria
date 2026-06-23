@@ -1,0 +1,30 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #121414;
+    color: #e2e2e2;
+    overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #121414;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333535;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #444748;
+}
+
+.icono-relleno {
+    font-variation-settings: 'FILL' 1;
+}

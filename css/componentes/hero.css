@@ -1,0 +1,9 @@
+.superposicion-hero {
+    background: linear-gradient(to right, rgba(18, 20, 20, 0.95) 20%, rgba(18, 20, 20, 0.4) 100%);
+}
+
+.texto-degradado {
+    background: linear-gradient(180deg, #FFFFFF 0%, #c8c6c5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
