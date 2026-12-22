@@ -4,3 +4,7 @@
     font-size: 14px;
     color: #c8c6c5;
 }
+
+.mensaje-confirmacion[data-estado="error"] {
+    color: #FF4D6A;
+}

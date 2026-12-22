@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Velocidad Elite">
+  <rect width="64" height="64" rx="10" fill="#121414"/>
+  <path d="M8 40 L20 18 H44 L56 40 L48 46 H16 Z" fill="#1e2020" stroke="#FF4D6A" stroke-width="2"/>
+  <circle cx="20" cy="44" r="6" fill="#121414" stroke="#c8c6c5" stroke-width="2"/>
+  <circle cx="44" cy="44" r="6" fill="#121414" stroke="#c8c6c5" stroke-width="2"/>
+  <path d="M24 28 H40 L44 36 H20 Z" fill="#FF4D6A"/>
+</svg>

@@ -6,7 +6,7 @@
 }
 
 .tarjeta-vehiculo {
-    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .tarjeta-vehiculo:hover {
@@ -25,5 +25,63 @@
 
 .favorito-activo .material-symbols-outlined {
     font-variation-settings: 'FILL' 1;
-    color: #E31837;
+    color: #FF4D6A;
+}
+
+.modal-fondo {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.72);
+    z-index: 80;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.modal-fondo[hidden] {
+    display: none;
+}
+
+.modal-panel {
+    background: #1e2020;
+    border: 1px solid rgba(142, 145, 146, 0.3);
+    max-width: 720px;
+    width: 100%;
+    max-height: 90vh;
+    overflow: auto;
+    padding: 1.5rem;
+}
+
+.galeria-grilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1rem;
+}
+
+.pagina-activa {
+    border-color: #FF4D6A;
+    color: #FF4D6A;
+}
+
+[data-paginacion][hidden],
+[data-catalogo-vacio][hidden],
+[data-vehiculo][hidden] {
+    display: none !important;
+}
+
+.boton-pagina-nav {
+    min-width: 5.5rem;
+    padding: 0 0.75rem;
+    width: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tarjeta-vehiculo,
+    .tarjeta-vehiculo:hover,
+    .imagen-vehiculo {
+        transition: none;
+        transform: none;
+        filter: none;
+    }
 }

@@ -3,57 +3,66 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Servicios Postventa - Velocidad Elite</title>
-
+<title>Servicios | Velocidad Elite</title>
+<meta name="description" content="Servicios postventa de Velocidad Elite: mantenimiento, diagnóstico, reparación de motor y estética automotriz. Agendá una cita simulada." />
+<meta property="og:title" content="Servicios | Velocidad Elite" />
+<meta property="og:description" content="Mantenimiento, diagnóstico y estética para vehículos de alto rendimiento." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="img/excelencia-tecnica.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script src="js/config/configuracion-tailwind.js"></script>
-
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400;700&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-
 <link rel="stylesheet" href="css/base.css" />
 <link rel="stylesheet" href="css/componentes/navegacion.css" />
 <link rel="stylesheet" href="css/componentes/animaciones.css" />
 <link rel="stylesheet" href="css/componentes/formularios.css" />
+<noscript>
+<style>
+.animar-entrada { opacity: 1 !important; transform: none !important; }
+</style>
+</noscript>
 </head>
 <body class="antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-tertiary selection:text-on-tertiary">
-<!-- Barra de navegación -->
-<header class="w-full bg-surface/80 dark:bg-surface/80 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/30 shadow-sm">
+<a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+<header class="w-full bg-surface/80 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/30 shadow-sm">
 <div class="flex justify-between items-center w-full px-gutter py-4 max-w-container-max mx-auto">
-<a class="font-headline-md text-headline-md font-black tracking-tighter text-on-surface dark:text-on-surface uppercase" href="index.html">
+<a class="font-headline-md text-headline-md font-black tracking-tighter text-on-surface uppercase" href="index.html">
                 VELOCIDAD ELITE
             </a>
-<nav class="hidden md:flex items-center space-x-8">
-<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="index.html">Inicio</a>
-<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="catalogo.html">Inventario</a>
-<a class="text-tertiary enlace-nav-activo font-label-caps text-label-caps" href="servicios.html">Servicios</a>
-<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="contacto.html">Contacto</a>
+<nav class="hidden md:flex items-center space-x-8" aria-label="Principal">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-label-caps text-label-caps" href="index.html">Inicio</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-label-caps text-label-caps" href="catalogo.html">Inventario</a>
+<a class="enlace-nav-activo font-label-caps text-label-caps" href="servicios.html" aria-current="page">Servicios</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-label-caps text-label-caps" href="contacto.html">Contacto</a>
 </nav>
 <div class="flex items-center space-x-4">
 <a class="hidden md:flex items-center justify-center px-6 py-3 bg-tertiary text-on-tertiary font-label-caps text-label-caps uppercase hover:bg-tertiary-fixed transition-colors" href="#cita">
                     Prueba de Manejo
                 </a>
-<button class="md:hidden text-on-surface hover:text-primary transition-colors" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-movil-boton>
-<span class="material-symbols-outlined">menu</span>
+<button class="md:hidden text-on-surface hover:text-primary transition-colors p-2" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú de navegación" data-menu-movil-boton>
+<span class="material-symbols-outlined" aria-hidden="true">menu</span>
 </button>
 </div>
 </div>
 <div id="menu-movil" class="hidden md:hidden flex-col gap-4 px-gutter py-6 bg-surface border-t border-outline-variant/20" data-menu-movil-panel>
 <a class="font-label-caps text-label-caps text-on-surface-variant" href="index.html">Inicio</a>
 <a class="font-label-caps text-label-caps text-on-surface-variant" href="catalogo.html">Inventario</a>
-<a class="font-label-caps text-label-caps text-tertiary enlace-nav-activo" href="servicios.html">Servicios</a>
+<a class="font-label-caps text-label-caps enlace-nav-activo" href="servicios.html" aria-current="page">Servicios</a>
 <a class="font-label-caps text-label-caps text-on-surface-variant" href="contacto.html">Contacto</a>
 </div>
 </header>
-<main class="flex-grow">
-<!-- Hero -->
+<main class="flex-grow" id="contenido-principal">
 <section class="relative w-full h-[614px] min-h-[500px] flex items-center justify-center overflow-hidden">
 <div class="absolute inset-0 z-0">
 <div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-10"></div>
-<img alt="Taller de Velocidad Elite" class="w-full h-full object-cover object-center opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9Pc5JmeNUwgo7_5oSMYcdlWjTN0LTGgqOH0QITn_Dtv9PyKVtI4SLoxWIA_J0WmynfNcZZMcr4_PQjrjSniC525oLdBOSeWddJe53Ox095CcCVDFlaVMvOKlKBnWf74Pj51bHrt1uH6bf-dsRfY8YM3Fd3eI8afEAnQneb0vHOUba9ST9NhnOoP2fU35iQ6M-C6KrGlVxVAu3h2O3NtNjILwnAlThzePB3tmHUQ7Mx11rQ_UQ9-b2fFTb00hkKfQOdLqIl85B"/>
+<img alt="Taller de Velocidad Elite con un deportivo bajo iluminación cenital" class="w-full h-full object-cover object-center opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9Pc5JmeNUwgo7_5oSMYcdlWjTN0LTGgqOH0QITn_Dtv9PyKVtI4SLoxWIA_J0WmynfNcZZMcr4_PQjrjSniC525oLdBOSeWddJe53Ox095CcCVDFlaVMvOKlKBnWf74Pj51bHrt1uH6bf-dsRfY8YM3Fd3eI8afEAnQneb0vHOUba9ST9NhnOoP2fU35iQ6M-C6KrGlVxVAu3h2O3NtNjILwnAlThzePB3tmHUQ7Mx11rQ_UQ9-b2fFTb00hkKfQOdLqIl85B" />
 </div>
 <div class="relative z-20 text-center px-gutter max-w-container-max mx-auto w-full animar-entrada">
-<h1 class="font-headline-display text-headline-display md:font-headline-display md:text-headline-display text-on-surface uppercase mb-4 tracking-tighter drop-shadow-2xl">
+<h1 class="font-headline-display text-4xl md:text-6xl lg:text-headline-display text-on-surface uppercase mb-4 tracking-tighter drop-shadow-2xl">
                     Servicios Postventa
                 </h1>
 <p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto">
@@ -62,66 +71,62 @@
                 </p>
 </div>
 </section>
-<!-- Grilla de servicios -->
 <section class="py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max mx-auto" id="servicios">
+<h2 class="sr-only">Catálogo de servicios</h2>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-<!-- Servicio 1: tarjeta grande -->
 <div class="md:col-span-2 group relative overflow-hidden rounded-lg bg-[#242424] border border-outline-variant/30 hover:border-tertiary transition-all duration-500 min-h-[400px] animar-entrada">
 <div class="absolute inset-0 bg-gradient-to-r from-black/90 to-transparent z-10"></div>
-<img alt="Mantenimiento preventivo de vehículo de alto rendimiento" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCjbF0M60Dto0M7fY1Q5froPkwErrJSFdZts7cS9tIpoHJosc5BhClzxjRnvp16FtQTwQHZOA3F7_46KZjkClJIikR3f_GNjt5n_S5WhuV-L-v2CkIMQNWQEuHDOgmWGN7d8ctuaSQYp-5rvqEYcWE7ncqWG_-yjmkgOOiqWFjz1wWbQFd6fwnoVQBcG9zolTvq3mY2lwNngzatPE5DO_GAKM9JIaZ4DL4sXlOX-c3-VOoOflJf-GXGKisvCukz7Xs5HNyHQzu"/>
+<img alt="Mantenimiento preventivo de vehículo de alto rendimiento" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCjbF0M60Dto0M7fY1Q5froPkwErrJSFdZts7cS9tIpoHJosc5BhClzxjRnvp16FtQTwQHZOA3F7_46KZjkClJIikR3f_GNjt5n_S5WhuV-L-v2CkIMQNWQEuHDOgmWGN7d8ctuaSQYp-5rvqEYcWE7ncqWG_-yjmkgOOiqWFjz1wWbQFd6fwnoVQBcG9zolTvq3mY2lwNngzatPE5DO_GAKM9JIaZ4DL4sXlOX-c3-VOoOflJf-GXGKisvCukz7Xs5HNyHQzu" loading="lazy" />
 <div class="relative z-20 p-8 h-full flex flex-col justify-end">
-<span class="material-symbols-outlined text-tertiary text-4xl mb-4 transform transition-transform duration-500 group-hover:-translate-y-2">build</span>
+<span class="material-symbols-outlined text-tertiary text-4xl mb-4" aria-hidden="true">build</span>
 <h3 class="font-headline-md text-headline-md text-on-surface mb-2 uppercase tracking-tight">Mantenimiento Preventivo</h3>
-<p class="font-body-md text-body-md text-on-surface-variant max-w-md transition-all duration-500 group-hover:text-on-surface">
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
                             Revisiones exhaustivas programadas para anticipar el desgaste y garantizar la longevidad de los componentes críticos.
                         </p>
-<div class="mt-6 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+<div class="mt-6">
 <a class="inline-flex items-center space-x-2 text-tertiary font-label-caps text-label-caps uppercase hover:underline" href="#cita">
 <span>Ver Programa</span>
-<span class="material-symbols-outlined text-sm">arrow_forward</span>
+<span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
 </a>
 </div>
 </div>
 </div>
-<!-- Servicio 2 -->
 <div class="group relative overflow-hidden rounded-lg bg-[#242424] border border-outline-variant/30 hover:border-tertiary transition-all duration-500 min-h-[400px] animar-entrada">
 <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/90 z-10"></div>
-<img alt="Diagnóstico computarizado de vehículo" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiGRnxGm_PpeRc1FLABTFnZ_yyvNHe0sE3n7c1Vet_UhAzYnFOqTmNT1C83ioy4_NovWb-nfZKUITy3VRaspL3DaR2Ty4-IU833dg6vx1FzgSTXYMnANNaF0LM6qhNDRMP29MnfgCTEbGvAiUmFoMi5OGeuKtZ-LNNiWP3gBFSjI-tzwtdcy8XUjFoG13-Jinq77TJ52psG9ES7F1dQds6ocVD6F8BkhYkKBfqmNOL_t-k1z9sGez-_Lfey4de8lfdmBIRZUkm"/>
+<img alt="Diagnóstico computarizado de vehículo" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiGRnxGm_PpeRc1FLABTFnZ_yyvNHe0sE3n7c1Vet_UhAzYnFOqTmNT1C83ioy4_NovWb-nfZKUITy3VRaspL3DaR2Ty4-IU833dg6vx1FzgSTXYMnANNaF0LM6qhNDRMP29MnfgCTEbGvAiUmFoMi5OGeuKtZ-LNNiWP3gBFSjI-tzwtdcy8XUjFoG13-Jinq77TJ52psG9ES7F1dQds6ocVD6F8BkhYkKBfqmNOL_t-k1z9sGez-_Lfey4de8lfdmBIRZUkm" loading="lazy" />
 <div class="relative z-20 p-8 h-full flex flex-col justify-end">
-<span class="material-symbols-outlined text-tertiary text-4xl mb-4 transform transition-transform duration-500 group-hover:-translate-y-2">memory</span>
+<span class="material-symbols-outlined text-tertiary text-4xl mb-4" aria-hidden="true">memory</span>
 <h3 class="font-headline-md text-headline-md text-[24px] text-on-surface mb-2 uppercase tracking-tight">Diagnóstico Computarizado</h3>
-<p class="font-body-md text-body-md text-on-surface-variant text-sm transition-all duration-500 group-hover:text-on-surface">
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">
                             Análisis telemétrico avanzado para identificar anomalías con precisión milimétrica.
                         </p>
-<div class="mt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+<div class="mt-4">
 <span class="text-tertiary font-label-caps text-[10px] uppercase border border-tertiary/30 px-2 py-1">Tecnología V-Series</span>
 </div>
 </div>
 </div>
-<!-- Servicio 3 -->
 <div class="group relative overflow-hidden rounded-lg bg-[#242424] border border-outline-variant/30 hover:border-tertiary transition-all duration-500 min-h-[400px] animar-entrada">
 <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent z-10"></div>
-<img alt="Reparación de motor" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh4-zqHd_wjdbLlrc4ath_7JELTPPAR0mL3_p8WlrcTlC1tfIsPzsTRhieGRMSoxdzg9i13hZ2Oq4FMnJzRITyxhbu2opTtwwYqjvN7md1qujqVZqKPEFKJkDv1DmPVyisWFDB-gGSC5X3fNqVNb9gmRy8SpYKMN_eDe8xRIXvdbqDRS0KyTHAcWqi7PFxlHTgzRfXwx5LtY-0CEutvoWD0cwpRe0SBYz3cHBOuRC6m2Vwdew5YN4PfZoUkP2quVPVhFfOMi-V"/>
+<img alt="Reparación de motor" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh4-zqHd_wjdbLlrc4ath_7JELTPPAR0mL3_p8WlrcTlC1tfIsPzsTRhieGRMSoxdzg9i13hZ2Oq4FMnJzRITyxhbu2opTtwwYqjvN7md1qujqVZqKPEFKJkDv1DmPVyisWFDB-gGSC5X3fNqVNb9gmRy8SpYKMN_eDe8xRIXvdbqDRS0KyTHAcWqi7PFxlHTgzRfXwx5LtY-0CEutvoWD0cwpRe0SBYz3cHBOuRC6m2Vwdew5YN4PfZoUkP2quVPVhFfOMi-V" loading="lazy" />
 <div class="relative z-20 p-8 h-full flex flex-col justify-end">
-<span class="material-symbols-outlined text-tertiary text-4xl mb-4 transform transition-transform duration-500 group-hover:-translate-y-2">settings_suggest</span>
+<span class="material-symbols-outlined text-tertiary text-4xl mb-4" aria-hidden="true">settings_suggest</span>
 <h3 class="font-headline-md text-headline-md text-[24px] text-on-surface mb-2 uppercase tracking-tight">Reparación de Motor</h3>
-<p class="font-body-md text-body-md text-on-surface-variant text-sm transition-all duration-500 group-hover:text-on-surface">
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">
                             Intervenciones mayores realizadas por especialistas certificados en motores de alto rendimiento.
                         </p>
 <a class="mt-6 block w-full py-3 bg-white/5 border border-white/10 text-on-surface font-label-caps text-[11px] uppercase hover:bg-tertiary hover:text-on-tertiary transition-colors text-center" href="#cita">Solicitar Presupuesto</a>
 </div>
 </div>
-<!-- Servicio 4: franja horizontal -->
 <div class="md:col-span-2 group relative overflow-hidden rounded-lg bg-[#242424] border border-outline-variant/30 hover:border-tertiary transition-all duration-500 min-h-[400px] flex items-center animar-entrada">
 <div class="absolute inset-0 bg-gradient-to-r from-black/95 via-black/60 to-transparent z-10"></div>
-<img alt="Detallado estético del vehículo" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-60 object-right" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADH66MlzsibO1Gd0bvT6iOpLTVbmemL7SQyl0F3s3S1WUqbE197sQN7yvw3WCltrOCaO18lmkkImelSmQQI35oKz-V5VI4AuRRsfEz9gfgB8umwCRT0FYblOhDyGitZ91lBhB-a3bgoYfwzXse82ZMoUus6ytDOk-XjZ92H18XlYCsC2DCI66mK0FVdmpnc89C0HTa7kOTIA9UrOxcjd_qhmSOlgcSwdp-bcd7pnKkxHNYxHaXESBzR2GrZJHUEqAVYxKfGukI"/>
+<img alt="Detallado estético del vehículo" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-60 object-right" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADH66MlzsibO1Gd0bvT6iOpLTVbmemL7SQyl0F3s3S1WUqbE197sQN7yvw3WCltrOCaO18lmkkImelSmQQI35oKz-V5VI4AuRRsfEz9gfgB8umwCRT0FYblOhDyGitZ91lBhB-a3bgoYfwzXse82ZMoUus6ytDOk-XjZ92H18XlYCsC2DCI66mK0FVdmpnc89C0HTa7kOTIA9UrOxcjd_qhmSOlgcSwdp-bcd7pnKkxHNYxHaXESBzR2GrZJHUEqAVYxKfGukI" loading="lazy" />
 <div class="relative z-20 p-8 w-full md:w-3/5">
-<span class="material-symbols-outlined text-tertiary text-4xl mb-4 transform transition-transform duration-500 group-hover:-translate-y-2">cleaning_services</span>
+<span class="material-symbols-outlined text-tertiary text-4xl mb-4" aria-hidden="true">cleaning_services</span>
 <h3 class="font-headline-md text-headline-md text-on-surface mb-2 uppercase tracking-tight">Estética Automotriz</h3>
-<p class="font-body-md text-body-md text-on-surface-variant transition-all duration-500 group-hover:text-on-surface">
+<p class="font-body-md text-body-md text-on-surface-variant">
                             Restauración y protección de superficies exteriores e interiores, utilizando compuestos cerámicos y técnicas de pulido de grado exposición.
                         </p>
-<div class="mt-8 flex space-x-4 opacity-0 group-hover:opacity-100 transition-opacity duration-700">
+<div class="mt-8 flex space-x-4">
 <span class="text-xs text-on-surface-variant uppercase border-r border-outline-variant pr-4">Interior</span>
 <span class="text-xs text-on-surface-variant uppercase border-r border-outline-variant pr-4">Exterior</span>
 <span class="text-xs text-on-surface-variant uppercase">Cerámico</span>
@@ -130,7 +135,6 @@
 </div>
 </div>
 </section>
-<!-- Testimonios de Taller -->
 <section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-lowest overflow-hidden">
 <div class="max-w-container-max mx-auto px-gutter">
 <div class="text-center mb-16 animar-entrada">
@@ -138,9 +142,8 @@
 <div class="w-20 h-1 bg-tertiary mx-auto"></div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Testimonio 1 -->
 <div class="bg-surface p-8 border border-outline-variant/30 animar-entrada">
-<div class="flex text-tertiary mb-6">
+<div class="flex text-tertiary mb-6" aria-hidden="true">
 <span class="material-symbols-outlined icono-relleno">star</span>
 <span class="material-symbols-outlined icono-relleno">star</span>
 <span class="material-symbols-outlined icono-relleno">star</span>
@@ -150,7 +153,7 @@
 <p class="font-body-md italic mb-8 text-on-surface">"La atención al detalle en el servicio de mi GT fue excepcional. El diagnóstico fue preciso y el coche se siente como nuevo. Definitivamente el mejor taller especializado."</p>
 <div class="flex items-center space-x-4">
 <div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center border border-outline-variant">
-<span class="material-symbols-outlined text-secondary">person</span>
+<span class="material-symbols-outlined text-secondary" aria-hidden="true">person</span>
 </div>
 <div>
 <p class="font-label-caps text-label-caps uppercase">Ricardo Salinas</p>
@@ -158,9 +161,8 @@
 </div>
 </div>
 </div>
-<!-- Testimonio 2 -->
 <div class="bg-surface p-8 border border-outline-variant/30 animar-entrada retraso-100">
-<div class="flex text-tertiary mb-6">
+<div class="flex text-tertiary mb-6" aria-hidden="true">
 <span class="material-symbols-outlined icono-relleno">star</span>
 <span class="material-symbols-outlined icono-relleno">star</span>
 <span class="material-symbols-outlined icono-relleno">star</span>
@@ -170,7 +172,7 @@
 <p class="font-body-md italic mb-8 text-on-surface">"Confío plenamente en el equipo técnico. La transparencia en el proceso de mantenimiento preventivo me da la tranquilidad que necesito para disfrutar mi vehículo."</p>
 <div class="flex items-center space-x-4">
 <div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center border border-outline-variant">
-<span class="material-symbols-outlined text-secondary">person</span>
+<span class="material-symbols-outlined text-secondary" aria-hidden="true">person</span>
 </div>
 <div>
 <p class="font-label-caps text-label-caps uppercase">Elena Torres</p>
@@ -178,9 +180,8 @@
 </div>
 </div>
 </div>
-<!-- Testimonio 3 -->
 <div class="bg-surface p-8 border border-outline-variant/30 animar-entrada retraso-200">
-<div class="flex text-tertiary mb-6">
+<div class="flex text-tertiary mb-6" aria-hidden="true">
 <span class="material-symbols-outlined icono-relleno">star</span>
 <span class="material-symbols-outlined icono-relleno">star</span>
 <span class="material-symbols-outlined icono-relleno">star</span>
@@ -190,7 +191,7 @@
 <p class="font-body-md italic mb-8 text-on-surface">"El servicio de estética automotriz superó mis expectativas. El acabado cerámico es de otro nivel, el brillo es profundo e impecable."</p>
 <div class="flex items-center space-x-4">
 <div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center border border-outline-variant">
-<span class="material-symbols-outlined text-secondary">person</span>
+<span class="material-symbols-outlined text-secondary" aria-hidden="true">person</span>
 </div>
 <div>
 <p class="font-label-caps text-label-caps uppercase">Mauricio Ruiz</p>
@@ -201,21 +202,20 @@
 </div>
 </div>
 </section>
-<!-- Formulario de cita -->
 <section class="py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max mx-auto relative" id="cita">
 <div class="absolute inset-0 bg-surface-container-low/50 backdrop-blur-3xl rounded-lg -z-10 border border-outline-variant/20"></div>
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 p-8 md:p-16">
 <div class="flex flex-col justify-center animar-entrada">
-<h2 class="font-headline-lg md:font-headline-lg text-headline-lg md:text-headline-lg text-on-surface uppercase tracking-tighter mb-6">
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tighter mb-6">
                         Agenda tu Cita
                     </h2>
 <p class="font-body-lg text-body-lg text-secondary mb-8">
-                        Solicite un espacio en nuestro centro de servicio. Un asesor especializado confirmará su horario y preparará las instalaciones para recibir su vehículo.
+                        Solicite un espacio en nuestro centro de servicio. Este formulario es una demostración: la solicitud se confirma en pantalla y no se envía a un servidor.
                     </p>
 <div class="space-y-6">
 <div class="flex items-center space-x-4">
 <div class="w-12 h-12 rounded-full bg-[#242424] flex items-center justify-center border border-outline-variant/50">
-<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="material-symbols-outlined text-primary" aria-hidden="true">location_on</span>
 </div>
 <div>
 <p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Centro de Servicio Elite</p>
@@ -224,7 +224,7 @@
 </div>
 <div class="flex items-center space-x-4">
 <div class="w-12 h-12 rounded-full bg-[#242424] flex items-center justify-center border border-outline-variant/50">
-<span class="material-symbols-outlined text-primary">schedule</span>
+<span class="material-symbols-outlined text-primary" aria-hidden="true">schedule</span>
 </div>
 <div>
 <p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Horario de Atención</p>
@@ -235,36 +235,36 @@
 </div>
 <div class="bg-[#1A1A1A] p-8 rounded-lg border border-outline-variant/30 relative overflow-hidden animar-entrada">
 <div class="absolute -top-20 -right-20 w-64 h-64 bg-tertiary/5 rounded-full blur-3xl pointer-events-none"></div>
-<form action="#" class="space-y-6 relative z-10" method="POST" data-formulario-cita>
+<form class="space-y-6 relative z-10" data-formulario-cita novalidate>
 <div class="space-y-2">
 <label class="font-label-caps text-label-caps text-on-surface-variant uppercase block" for="name">Nombre Completo</label>
-<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-on-surface font-body-md text-body-md px-0 py-2 transition-colors placeholder-on-surface-variant/50" id="name" name="name" placeholder="Ej. Carlos Mendoza" required type="text"/>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-on-surface font-body-md text-body-md px-0 py-2 transition-colors placeholder-on-surface-variant/50" id="name" name="name" placeholder="Ej. Carlos Mendoza" required type="text" autocomplete="name" />
 </div>
 <div class="space-y-2">
 <label class="font-label-caps text-label-caps text-on-surface-variant uppercase block" for="phone">Teléfono de Contacto</label>
-<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-on-surface font-body-md text-body-md px-0 py-2 transition-colors placeholder-on-surface-variant/50" id="phone" name="phone" placeholder="+52 (55) 1234-5678" required type="tel"/>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-on-surface font-body-md text-body-md px-0 py-2 transition-colors placeholder-on-surface-variant/50" id="phone" name="phone" placeholder="+52 55 1234 5678" required type="tel" inputmode="tel" autocomplete="tel" pattern="[+]?[0-9\s().-]{8,20}" title="Ingresá un teléfono válido, por ejemplo +52 55 1234 5678" />
 </div>
 <div class="space-y-2">
 <label class="font-label-caps text-label-caps text-on-surface-variant uppercase block" for="car-model">Modelo del Vehículo</label>
-<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-on-surface font-body-md text-body-md px-0 py-2 transition-colors placeholder-on-surface-variant/50" id="car-model" name="car-model" placeholder="Ej. V-Series GT 2023" required type="text"/>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-on-surface font-body-md text-body-md px-0 py-2 transition-colors placeholder-on-surface-variant/50" id="car-model" name="car-model" placeholder="Ej. V-Series GT 2023" required type="text" />
 </div>
 <div class="space-y-2">
 <label class="font-label-caps text-label-caps text-on-surface-variant uppercase block" for="date">Fecha Preferida</label>
-<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-on-surface font-body-md text-body-md px-0 py-2 transition-colors [color-scheme:dark]" id="date" name="date" required type="date"/>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-tertiary focus:ring-0 text-on-surface font-body-md text-body-md px-0 py-2 transition-colors [color-scheme:dark]" id="date" name="date" required type="date" />
 </div>
 <div class="pt-4">
 <button class="w-full py-4 bg-tertiary text-on-tertiary font-label-caps text-label-caps uppercase hover:bg-white hover:text-black transition-all duration-300 flex justify-center items-center space-x-2 group" type="submit">
 <span>Solicitar Cita</span>
-<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
 </button>
 </div>
+<p class="mensaje-confirmacion" data-mensaje-confirmacion role="status" aria-live="polite"></p>
 </form>
 </div>
 </div>
 </section>
 </main>
-<!-- Pie de página -->
-<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant">
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant">
 <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-section-gap-desktop max-w-container-max mx-auto">
 <div class="col-span-1 md:col-span-1 flex flex-col space-y-4">
 <div class="font-headline-md text-headline-md font-black text-on-surface uppercase tracking-tighter">
@@ -275,13 +275,13 @@
                 </p>
 </div>
 <div class="col-span-1 md:col-span-3 flex flex-wrap justify-end gap-x-8 gap-y-4 items-center">
-<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 duration-200 font-label-caps text-label-caps uppercase focus:ring-1 focus:ring-tertiary outline-none" href="#">Aviso de Privacidad</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 duration-200 font-label-caps text-label-caps uppercase focus:ring-1 focus:ring-tertiary outline-none" href="#">Términos de Servicio</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 duration-200 font-label-caps text-label-caps uppercase focus:ring-1 focus:ring-tertiary outline-none" href="#">Financiamiento</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 duration-200 font-label-caps text-label-caps uppercase focus:ring-1 focus:ring-tertiary outline-none" href="#">Ubicaciones</a>
+<a class="text-on-surface-variant hover:text-brand-red-text font-label-caps text-label-caps uppercase" href="contacto.html#privacidad">Aviso de Privacidad</a>
+<a class="text-on-surface-variant hover:text-brand-red-text font-label-caps text-label-caps uppercase" href="contacto.html#terminos">Términos de Servicio</a>
+<a class="text-on-surface-variant hover:text-brand-red-text font-label-caps text-label-caps uppercase" href="index.html#financiamiento">Financiamiento</a>
+<a class="text-on-surface-variant hover:text-brand-red-text font-label-caps text-label-caps uppercase" href="contacto.html#ubicaciones">Ubicaciones</a>
 </div>
 <div class="col-span-1 md:col-span-4 mt-8 pt-8 border-t border-outline-variant/30 flex justify-center md:justify-start">
-<p class="text-secondary dark:text-secondary font-body-md text-body-md text-sm">
+<p class="text-secondary font-body-md text-body-md text-sm">
                     © 2024 Velocidad Elite. Todos los derechos reservados.
                 </p>
 </div>
