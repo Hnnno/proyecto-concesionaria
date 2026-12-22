@@ -3,41 +3,52 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Contacto | VELOCIDAD ELITE</title>
-
+<title>Contacto | Velocidad Elite</title>
+<meta name="description" content="Contactá a Velocidad Elite por teléfono, WhatsApp o correo. Showroom en Polanco, CDMX." />
+<meta property="og:title" content="Contacto | Velocidad Elite" />
+<meta property="og:description" content="Teléfono, WhatsApp, correo y formulario de demostración para consultas y pruebas de manejo." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="img/showroom-contacto.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script src="js/config/configuracion-tailwind.js"></script>
-
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400;700&display=swap" rel="stylesheet" />
-
 <link rel="stylesheet" href="css/base.css" />
 <link rel="stylesheet" href="css/componentes/navegacion.css" />
 <link rel="stylesheet" href="css/componentes/animaciones.css" />
 <link rel="stylesheet" href="css/componentes/formularios.css" />
+<noscript>
+<style>
+.animar-entrada { opacity: 1 !important; transform: none !important; }
+</style>
+</noscript>
 </head>
 <body class="bg-background text-on-surface antialiased flex flex-col min-h-screen">
-<!-- Barra de navegación -->
-<nav class="bg-surface/80 backdrop-blur-md text-primary top-0 sticky border-b border-outline-variant/30 shadow-sm z-50">
+<a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+<header>
+<nav class="bg-surface/80 backdrop-blur-md top-0 sticky border-b border-outline-variant/30 shadow-sm z-50" aria-label="Principal">
 <div class="flex justify-between items-center w-full px-gutter py-4 max-w-container-max mx-auto">
 <a class="font-headline-md text-headline-md font-black tracking-tighter text-on-surface hover:text-primary transition-colors" href="index.html">
                 VELOCIDAD ELITE
             </a>
 <div class="hidden md:flex space-x-8 items-center font-label-caps text-label-caps">
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="index.html">Inicio</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="catalogo.html">Inventario</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="servicios.html">Servicios</a>
-<a class="text-tertiary enlace-nav-activo" href="contacto.html">Contacto</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">Inicio</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="catalogo.html">Inventario</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="servicios.html">Servicios</a>
+<a class="enlace-nav-activo" href="contacto.html" aria-current="page">Contacto</a>
 </div>
 <div class="flex items-center space-x-4">
-<button class="text-on-surface-variant hover:text-primary transition-colors" type="button">
-<span class="material-symbols-outlined">search</span>
-</button>
-<a class="hidden md:inline-block bg-[#E31837] text-white font-label-caps text-label-caps uppercase px-6 py-3 rounded-DEFAULT hover:bg-tertiary hover:text-on-tertiary transition-colors duration-300" href="servicios.html#cita">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="catalogo.html#busqueda" aria-label="Buscar en el inventario">
+<span class="material-symbols-outlined" aria-hidden="true">search</span>
+</a>
+<a class="hidden md:inline-block bg-[#E31837] text-white font-label-caps text-label-caps uppercase px-6 py-3 hover:bg-tertiary hover:text-on-tertiary transition-colors duration-300" href="servicios.html#cita">
                     Prueba de Manejo
                 </a>
-<button class="md:hidden text-on-surface-variant hover:text-primary transition-colors" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-movil-boton>
-<span class="material-symbols-outlined">menu</span>
+<button class="md:hidden text-on-surface-variant hover:text-primary transition-colors p-2" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú de navegación" data-menu-movil-boton>
+<span class="material-symbols-outlined" aria-hidden="true">menu</span>
 </button>
 </div>
 </div>
@@ -45,112 +56,105 @@
 <a class="font-label-caps text-label-caps text-on-surface-variant" href="index.html">Inicio</a>
 <a class="font-label-caps text-label-caps text-on-surface-variant" href="catalogo.html">Inventario</a>
 <a class="font-label-caps text-label-caps text-on-surface-variant" href="servicios.html">Servicios</a>
-<a class="font-label-caps text-label-caps text-tertiary enlace-nav-activo" href="contacto.html">Contacto</a>
+<a class="font-label-caps text-label-caps enlace-nav-activo" href="contacto.html" aria-current="page">Contacto</a>
 </div>
 </nav>
-<!-- Contenido principal -->
-<main class="flex-grow">
-<!-- Hero con fondo de showroom -->
+</header>
+<main class="flex-grow" id="contenido-principal">
 <section class="relative min-h-[500px] flex items-center overflow-hidden">
 <div class="absolute inset-0 z-0">
-<img alt="Showroom Velocidad Elite" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvC8Z27Ep-nWfP1duDEvdpq7-mSk_h9Pusazj9rTSSZDVpHhwTNlSYxD0WZL5nTPPqQv9exOuHkxw3BMNJrV0GTCqITVm9PhxXyj_4j6mPNd2rhBzY-WLePh4smKAKx5ricGVGdVFdMEnRSbisPwzkW8GDzlV_DPEhgQE9nmqEKbFz2cW6SggPYGKwodIs1E0vV01FY1rJuCWCq7qiuH2MIvsr-jfRLuOLJ4kjzdjSXJaXjYdLwomk"/>
+<img alt="Showroom de Velocidad Elite con recepción y vehículos en exhibición" class="w-full h-full object-cover" src="img/showroom-contacto.jpg" />
 <div class="absolute inset-0 bg-gradient-to-b from-surface/90 via-surface/70 to-background"></div>
 </div>
 <div class="relative z-10 pt-section-gap-mobile md:pt-section-gap-desktop pb-16 px-gutter max-w-container-max mx-auto text-center w-full animar-entrada">
-<h1 class="font-headline-display text-headline-display md:font-headline-display md:text-headline-display text-on-surface mb-4">CONÉCTATE CON EL RENDIMIENTO</h1>
+<h1 class="font-headline-display text-4xl md:text-6xl lg:text-headline-display text-on-surface mb-4">CONÉCTATE CON EL RENDIMIENTO</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Nuestro equipo de expertos está listo para asesorarte. Agenda tu prueba de manejo o resuelve cualquier duda sobre nuestro inventario exclusivo.</p>
 </div>
 </section>
-<!-- Información de contacto y formulario -->
 <section class="px-gutter pb-section-gap-desktop max-w-container-max mx-auto -mt-16 relative z-20">
 <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
-<!-- Columna izquierda: información y mapa -->
 <div class="md:col-span-5 space-y-gutter flex flex-col">
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
-<!-- Teléfono -->
-<div class="bg-surface-container border border-outline-variant/50 p-6 rounded-lg flex flex-col justify-center hover:bg-surface-container-high transition-all duration-300 group animar-entrada retraso-100 cursor-default">
+<a class="bg-surface-container border border-outline-variant/50 p-6 rounded-lg flex flex-col justify-center hover:bg-surface-container-high transition-all duration-300 group animar-entrada retraso-100" href="tel:+525512345678">
 <div class="w-12 h-12 bg-surface-variant rounded-full flex items-center justify-center mb-4 group-hover:bg-[#E31837]/20 transition-colors">
-<span class="material-symbols-outlined text-secondary group-hover:text-[#E31837]">call</span>
+<span class="material-symbols-outlined text-secondary group-hover:text-brand-red-text" aria-hidden="true">call</span>
 </div>
-<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-2">TELÉFONO</h3>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-2">TELÉFONO</h2>
 <p class="font-body-lg text-body-lg text-on-surface font-bold">+52 55 1234 5678</p>
-</div>
-<!-- WhatsApp -->
-<div class="bg-surface-container border border-outline-variant/50 p-6 rounded-lg flex flex-col justify-center hover:bg-surface-container-high transition-all duration-300 group animar-entrada retraso-200 cursor-default">
+</a>
+<a class="bg-surface-container border border-outline-variant/50 p-6 rounded-lg flex flex-col justify-center hover:bg-surface-container-high transition-all duration-300 group animar-entrada retraso-200" href="https://wa.me/525587654321" rel="noopener noreferrer" target="_blank">
 <div class="w-12 h-12 bg-surface-variant rounded-full flex items-center justify-center mb-4 group-hover:bg-[#E31837]/20 transition-colors">
-<span class="material-symbols-outlined text-secondary group-hover:text-[#E31837]">chat</span>
+<span class="material-symbols-outlined text-secondary group-hover:text-brand-red-text" aria-hidden="true">chat</span>
 </div>
-<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-2">WHATSAPP</h3>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-2">WHATSAPP</h2>
 <p class="font-body-lg text-body-lg text-on-surface font-bold">+52 55 8765 4321</p>
-</div>
-<!-- Correo -->
-<div class="bg-surface-container border border-outline-variant/50 p-6 rounded-lg flex flex-col justify-center hover:bg-surface-container-high transition-all duration-300 group sm:col-span-2 animar-entrada retraso-300 cursor-default">
+</a>
+<a class="bg-surface-container border border-outline-variant/50 p-6 rounded-lg flex flex-col justify-center hover:bg-surface-container-high transition-all duration-300 group sm:col-span-2 animar-entrada retraso-300" href="mailto:ventas@velocidadelite.com">
 <div class="w-12 h-12 bg-surface-variant rounded-full flex items-center justify-center mb-4 group-hover:bg-[#E31837]/20 transition-colors">
-<span class="material-symbols-outlined text-secondary group-hover:text-[#E31837]">mail</span>
+<span class="material-symbols-outlined text-secondary group-hover:text-brand-red-text" aria-hidden="true">mail</span>
 </div>
-<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-2">CORREO ELECTRÓNICO</h3>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-2">CORREO ELECTRÓNICO</h2>
 <p class="font-body-lg text-body-lg text-on-surface font-bold">ventas@velocidadelite.com</p>
+</a>
 </div>
-</div>
-<!-- Confianza Elite -->
 <div class="bg-surface-container-lowest border border-outline-variant/30 p-8 rounded-lg animar-entrada retraso-300">
 <div class="flex items-center space-x-3 mb-6">
-<span class="material-symbols-outlined text-tertiary">verified_user</span>
+<span class="material-symbols-outlined text-tertiary" aria-hidden="true">verified_user</span>
 <h2 class="font-label-caps text-label-caps text-on-surface">CONFIANZA ELITE</h2>
 </div>
 <div class="space-y-6">
 <div class="border-l-2 border-tertiary/30 pl-4">
 <p class="font-body-md text-on-surface-variant italic mb-2">"La atención personalizada en el showroom fue excepcional. Encontraron exactamente el modelo que buscaba."</p>
-<p class="font-label-caps text-[10px] text-tertiary">— CARLOS R., CLIENTE PLATINUM</p>
+<p class="font-label-caps text-[10px] texto-rojo-accesible">— CARLOS R., CLIENTE PLATINUM</p>
 </div>
 <div class="border-l-2 border-tertiary/30 pl-4">
 <p class="font-body-md text-on-surface-variant italic mb-2">"Profesionalismo de clase mundial. El proceso de prueba de manejo fue impecable."</p>
-<p class="font-label-caps text-[10px] text-tertiary">— MARÍA G., COLECCIONISTA</p>
+<p class="font-label-caps text-[10px] texto-rojo-accesible">— MARÍA G., COLECCIONISTA</p>
 </div>
 </div>
 </div>
-<!-- Mapa -->
-<div class="flex-grow bg-surface-container border border-outline-variant/50 rounded-lg overflow-hidden relative min-h-[250px] animar-entrada retraso-300">
-<img alt="Mapa de ubicación Polanco" class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVRz4GntUT5gn89PPqv72Iqxbz0xPPNK6vgSq0LccKmE-oAqbSls52liz5pGvHphfneIsbR_RMPYur5mftfH1s0e5EKRUV5U32qCK-1fxI3FodMKstSrozGdUtu6LAh8-04njr2cvAAr7YTUxeLcLHni4JSPBwvUd6z4nQEyPftIA8gHRcJ6gmwyxehMtqqibMFnrJxi2g4M7QJNJGuEkn6x9UT3pYMwImqS5893uzmVbgG-Uwxl3DVOX_tnGWJwzqx2IrfURc"/>
+<div class="flex-grow bg-surface-container border border-outline-variant/50 rounded-lg overflow-hidden relative min-h-[250px] animar-entrada retraso-300" id="ubicaciones">
+<img alt="Mapa estilizado de la ubicación del showroom en Polanco" class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVRz4GntUT5gn89PPqv72Iqxbz0xPPNK6vgSq0LccKmE-oAqbSls52liz5pGvHphfneIsbR_RMPYur5mftfH1s0e5EKRUV5U32qCK-1fxI3FodMKstSrozGdUtu6LAh8-04njr2cvAAr7YTUxeLcLHni4JSPBwvUd6z4nQEyPftIA8gHRcJ6gmwyxehMtqqibMFnrJxi2g4M7QJNJGuEkn6x9UT3pYMwImqS5893uzmVbgG-Uwxl3DVOX_tnGWJwzqx2IrfURc" loading="lazy" />
 <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-surface to-transparent">
-<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-1">SHOWROOM PRINCIPAL</h3>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-1">SHOWROOM PRINCIPAL</h2>
 <p class="font-body-md text-body-md text-on-surface">Av. Presidente Masaryk 123,<br/>Polanco, CDMX 11560</p>
 </div>
 </div>
 </div>
-<!-- Columna derecha: formulario y horarios -->
-<div class="md:col-span-7 bg-surface-container border border-outline-variant/50 rounded-lg p-8 lg:p-12 shadow-xl relative overflow-hidden flex flex-col justify-between animar-entrada retraso-200">
+<div class="md:col-span-7 bg-surface-container border border-outline-variant/50 rounded-lg p-8 lg:p-12 shadow-xl relative overflow-hidden flex flex-col justify-between animar-entrada retraso-200" id="formulario-contacto">
 <div class="absolute -top-40 -right-40 w-96 h-96 bg-[#E31837]/5 rounded-full blur-3xl pointer-events-none"></div>
 <div>
 <h2 class="font-headline-md text-headline-md text-on-surface mb-8">ENVÍANOS UN MENSAJE</h2>
-<form class="space-y-6" data-formulario-contacto>
+<p class="font-body-md text-on-surface-variant mb-6">Este formulario es una demostración: al enviarlo verás una confirmación en pantalla y no se despachará ningún mensaje real.</p>
+<form class="space-y-6" data-formulario-contacto novalidate>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
 <div class="relative group">
-<input class="peer w-full bg-transparent border-0 border-b border-outline-variant/50 text-on-surface font-body-md text-body-md px-0 py-2 focus:ring-0 focus:border-[#E31837] transition-all placeholder-transparent hover:border-on-surface-variant/70" id="nombre" name="nombre" placeholder="Nombre" required type="text"/>
-<label class="absolute left-0 -top-3.5 text-on-surface-variant font-label-caps text-[10px] transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:font-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label-caps peer-focus:text-[#E31837] group-hover:text-primary" for="nombre">NOMBRE COMPLETO</label>
+<input class="peer w-full bg-transparent border-0 border-b border-outline-variant/50 text-on-surface font-body-md text-body-md px-0 py-2 focus:ring-0 focus:border-brand-red-text transition-all placeholder-transparent hover:border-on-surface-variant/70" id="nombre" name="nombre" placeholder="Nombre" required type="text" autocomplete="name" />
+<label class="absolute left-0 -top-3.5 text-on-surface-variant font-label-caps text-[10px] transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:font-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label-caps peer-focus:text-brand-red-text" for="nombre">NOMBRE COMPLETO</label>
 </div>
 <div class="relative group">
-<input class="peer w-full bg-transparent border-0 border-b border-outline-variant/50 text-on-surface font-body-md text-body-md px-0 py-2 focus:ring-0 focus:border-[#E31837] transition-all placeholder-transparent hover:border-on-surface-variant/70" id="telefono" name="telefono" placeholder="Teléfono" type="tel"/>
-<label class="absolute left-0 -top-3.5 text-on-surface-variant font-label-caps text-[10px] transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:font-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label-caps peer-focus:text-[#E31837] group-hover:text-primary" for="telefono">TELÉFONO</label>
+<input class="peer w-full bg-transparent border-0 border-b border-outline-variant/50 text-on-surface font-body-md text-body-md px-0 py-2 focus:ring-0 focus:border-brand-red-text transition-all placeholder-transparent hover:border-on-surface-variant/70" id="telefono" name="telefono" placeholder="Teléfono" type="tel" inputmode="tel" autocomplete="tel" pattern="[+]?[0-9\s().-]{8,20}" title="Ingresá un teléfono válido, por ejemplo +52 55 1234 5678" />
+<label class="absolute left-0 -top-3.5 text-on-surface-variant font-label-caps text-[10px] transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:font-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label-caps peer-focus:text-brand-red-text" for="telefono">TELÉFONO</label>
 </div>
 </div>
 <div class="relative group">
-<input class="peer w-full bg-transparent border-0 border-b border-outline-variant/50 text-on-surface font-body-md text-body-md px-0 py-2 focus:ring-0 focus:border-[#E31837] transition-all placeholder-transparent hover:border-on-surface-variant/70" id="correo" name="correo" placeholder="Correo" required type="email"/>
-<label class="absolute left-0 -top-3.5 text-on-surface-variant font-label-caps text-[10px] transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:font-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label-caps peer-focus:text-[#E31837] group-hover:text-primary" for="correo">CORREO ELECTRÓNICO</label>
+<input class="peer w-full bg-transparent border-0 border-b border-outline-variant/50 text-on-surface font-body-md text-body-md px-0 py-2 focus:ring-0 focus:border-brand-red-text transition-all placeholder-transparent hover:border-on-surface-variant/70" id="correo" name="correo" placeholder="Correo" required type="email" autocomplete="email" />
+<label class="absolute left-0 -top-3.5 text-on-surface-variant font-label-caps text-[10px] transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:font-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label-caps peer-focus:text-brand-red-text" for="correo">CORREO ELECTRÓNICO</label>
 </div>
 <div class="relative group">
-<textarea class="peer w-full bg-transparent border-0 border-b border-outline-variant/50 text-on-surface font-body-md text-body-md px-0 py-2 focus:ring-0 focus:border-[#E31837] transition-all placeholder-transparent resize-none hover:border-on-surface-variant/70" id="mensaje" name="mensaje" placeholder="Mensaje" required rows="4"></textarea>
-<label class="absolute left-0 -top-3.5 text-on-surface-variant font-label-caps text-[10px] transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:font-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label-caps peer-focus:text-[#E31837] group-hover:text-primary" for="mensaje">¿EN QUÉ PODEMOS AYUDARTE?</label>
+<textarea class="peer w-full bg-transparent border-0 border-b border-outline-variant/50 text-on-surface font-body-md text-body-md px-0 py-2 focus:ring-0 focus:border-brand-red-text transition-all placeholder-transparent resize-none hover:border-on-surface-variant/70" id="mensaje" name="mensaje" placeholder="Mensaje" required rows="4"></textarea>
+<label class="absolute left-0 -top-3.5 text-on-surface-variant font-label-caps text-[10px] transition-all peer-placeholder-shown:text-body-md peer-placeholder-shown:font-body-md peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label-caps peer-focus:text-brand-red-text" for="mensaje">¿EN QUÉ PODEMOS AYUDARTE?</label>
 </div>
-<button class="w-full sm:w-auto bg-[#E31837] text-white font-label-caps text-label-caps uppercase px-8 py-4 rounded-DEFAULT hover:bg-tertiary hover:text-on-tertiary transition-all duration-300 flex items-center justify-center space-x-2 active:scale-95 transform" type="submit">
+<button class="w-full sm:w-auto bg-[#E31837] text-white font-label-caps text-label-caps uppercase px-8 py-4 hover:bg-tertiary hover:text-on-tertiary transition-all duration-300 flex items-center justify-center space-x-2" type="submit">
 <span>ENVIAR MENSAJE</span>
-<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
 </button>
+<p class="mensaje-confirmacion" data-mensaje-confirmacion role="status" aria-live="polite"></p>
 </form>
 </div>
 <div class="mt-12 pt-8 border-t border-outline-variant/30 flex flex-col sm:flex-row justify-between items-start sm:items-center">
 <div>
-<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-2">HORARIO DE ATENCIÓN</h3>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-2">HORARIO DE ATENCIÓN</h2>
 <div class="space-y-1">
 <p class="font-body-md text-body-md text-on-surface flex justify-between w-48">
 <span class="text-secondary">Lunes - Viernes:</span>
@@ -170,8 +174,17 @@
 </div>
 </div>
 </section>
+<section class="px-gutter pb-section-gap-desktop max-w-container-max mx-auto space-y-10" >
+<article id="privacidad">
+<h2 class="font-headline-md text-headline-md mb-4">Aviso de Privacidad</h2>
+<p class="font-body-md text-on-surface-variant">Velocidad Elite es un sitio de demostración. Los formularios no envían datos a un servidor ni almacenan información personal fuera de tu navegador. Los favoritos del catálogo se guardan únicamente en localStorage.</p>
+</article>
+<article id="terminos">
+<h2 class="font-headline-md text-headline-md mb-4">Términos de Servicio</h2>
+<p class="font-body-md text-on-surface-variant">El inventario, los precios y las citas mostrados son ficticios y se usan con fines educativos. Ninguna solicitud realizada en este sitio genera una reserva, cotización o compromiso comercial real.</p>
+</article>
+</section>
 </main>
-<!-- Pie de página -->
 <footer class="bg-surface-container-lowest text-secondary border-t border-outline-variant mt-auto">
 <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-section-gap-desktop max-w-container-max mx-auto">
 <div class="md:col-span-1 space-y-4">
@@ -183,10 +196,10 @@
                 </p>
 </div>
 <div class="md:col-span-3 flex flex-col md:flex-row justify-end items-start md:items-center space-y-4 md:space-y-0 md:space-x-8 font-label-caps text-label-caps">
-<a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 focus:ring-1 focus:ring-tertiary" href="#">Aviso de Privacidad</a>
-<a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 focus:ring-1 focus:ring-tertiary" href="#">Términos de Servicio</a>
-<a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 focus:ring-1 focus:ring-tertiary" href="#">Financiamiento</a>
-<a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform duration-200 focus:ring-1 focus:ring-tertiary" href="#">Ubicaciones</a>
+<a class="text-on-surface-variant hover:text-brand-red-text" href="contacto.html#privacidad">Aviso de Privacidad</a>
+<a class="text-on-surface-variant hover:text-brand-red-text" href="contacto.html#terminos">Términos de Servicio</a>
+<a class="text-on-surface-variant hover:text-brand-red-text" href="index.html#financiamiento">Financiamiento</a>
+<a class="text-on-surface-variant hover:text-brand-red-text" href="contacto.html#ubicaciones">Ubicaciones</a>
 </div>
 </div>
 </footer>

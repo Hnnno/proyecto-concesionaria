@@ -1,10 +1,15 @@
 .animar-entrada {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: all 0.8s ease-out;
+    opacity: 1;
+    transform: none;
 }
 
-.animar-entrada.activo {
+html.js .animar-entrada {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+html.js .animar-entrada.activo {
     opacity: 1;
     transform: translateY(0);
 }
@@ -23,4 +28,20 @@
 
 .retraso-400 {
     transition-delay: 400ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html.js .animar-entrada,
+    html.js .animar-entrada.activo {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .retraso-100,
+    .retraso-200,
+    .retraso-300,
+    .retraso-400 {
+        transition-delay: 0ms;
+    }
 }

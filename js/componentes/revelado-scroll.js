@@ -1,7 +1,16 @@
 export function inicializarRevelados() {
+    document.documentElement.classList.add('js');
+
     const elementos = document.querySelectorAll('.animar-entrada');
 
     if (elementos.length === 0) {
+        return;
+    }
+
+    const reducirMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (reducirMovimiento || typeof IntersectionObserver === 'undefined') {
+        elementos.forEach((elemento) => elemento.classList.add('activo'));
         return;
     }
 

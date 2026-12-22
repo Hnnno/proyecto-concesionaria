@@ -52,13 +52,14 @@ tailwind.config = {
                 "inverse-surface": "#e2e2e2",
                 "inverse-on-surface": "#2f3131",
                 "inverse-primary": "#5f5e5e",
-                "brand-red": "#E31837"
+                "brand-red": "#E31837",
+                "brand-red-text": "#FF4D6A"
             },
             borderRadius: {
                 DEFAULT: "0.125rem",
                 lg: "0.25rem",
                 xl: "0.5rem",
-                full: "0.75rem"
+                full: "9999px"
             },
             spacing: {
                 "container-max": "1440px",
@@ -84,7 +85,7 @@ tailwind.config = {
                 "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "700" }],
                 "headline-lg": ["48px", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "700" }],
                 "headline-lg-mobile": ["32px", { lineHeight: "1.2", fontWeight: "700" }],
-                "headline-display": ["80px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "900" }],
+                "headline-display": ["clamp(2.25rem, 6vw, 5rem)", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "900" }],
                 "price-display": ["24px", { lineHeight: "1", fontWeight: "700" }]
             }
         }

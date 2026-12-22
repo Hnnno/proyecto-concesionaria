@@ -1,60 +1,72 @@
 # Velocidad Elite
 
-Sitio web estático de cuatro páginas para una showroom automotriz de lujo (concepto demo, sin backend). Construido con HTML semántico y Tailwind CSS vía CDN, con la configuración, los estilos personalizados y la lógica de interacción separados en archivos propios.
+Sitio web estático de cuatro páginas para una showroom automotriz de lujo (concepto demo, sin backend). Está construido con HTML, CSS propio y Tailwind CSS vía CDN. La configuración, los estilos y la lógica de interacción viven en archivos separados.
 
 ## Estructura del proyecto
 
 ```
-velocidad-elite/
-├── index.html              página de inicio
-├── catalogo.html            inventario de vehículos
-├── servicios.html           servicios postventa y agenda de citas
-├── contacto.html            datos de contacto y formulario
+proyecto-concesionaria/
+├── index.html                 página de inicio
+├── catalogo.html              inventario con filtros, búsqueda, galería y paginación
+├── servicios.html             servicios postventa y agenda de citas
+├── contacto.html              datos de contacto, formulario y avisos legales
+├── img/                       imágenes locales, favicon y reemplazos de URLs rotas
 ├── css/
-│   ├── base.css              reset mínimo, scrollbar, utilidad de ícono relleno
+│   ├── base.css               reset mínimo, skip link, contraste y reduced motion
 │   ├── componentes/
-│   │   ├── hero.css          superposición y texto degradado del hero
-│   │   ├── navegacion.css    estado de enlace activo en el menú
-│   │   ├── botones.css       botón primario y secundario (inicio)
-│   │   ├── tarjetas.css       tarjeta premium y panel de cristal (inicio)
-│   │   ├── formularios.css    mensaje de confirmación de envío
-│   │   └── animaciones.css    scroll reveal y retrasos escalonados
+│   │   ├── hero.css
+│   │   ├── navegacion.css
+│   │   ├── botones.css
+│   │   ├── tarjetas.css
+│   │   ├── formularios.css
+│   │   └── animaciones.css    revelado progresivo solo cuando hay JS
 │   └── paginas/
-│       └── catalogo.css       tarjeta e imagen de vehículo, panel de filtros
-└── js/
-    ├── config/
-    │   └── configuracion-tailwind.js   configuración única de Tailwind
-    ├── componentes/
-    │   ├── revelado-scroll.js          IntersectionObserver para scroll reveal
-    │   ├── menu-movil.js                apertura/cierre del menú en mobile
-    │   ├── formulario-contacto.js       validación y confirmación de formularios
-    │   └── favoritos.js                 botón de favoritos en el catálogo
-    └── principal.js                     punto de entrada que inicializa todo
+│       └── catalogo.css
+├── js/
+│   ├── config/configuracion-tailwind.js
+│   ├── logica/                funciones puras de filtros, validación y favoritos
+│   ├── componentes/
+│   │   ├── revelado-scroll.js
+│   │   ├── menu-movil.js
+│   │   ├── formulario-contacto.js
+│   │   ├── newsletter.js
+│   │   ├── favoritos.js
+│   │   └── catalogo.js
+│   └── principal.js
+├── tests/                     pruebas con node --test
+├── scripts/verificar-imagenes.js
+└── .github/workflows/ci.yml
 ```
 
-## Mejoras realizadas sobre la versión original
+## Funcionalidades
 
-- Separación total de CSS y JavaScript: ya no hay bloques `<style>` ni `<script>` inline en el HTML.
-- Una sola configuración de Tailwind compartida por las 4 páginas (antes estaba duplicada y desincronizada en cada archivo).
-- Navegación corregida: los enlaces del menú apuntaban a `#` en todas las páginas; ahora enlazan correctamente entre `index.html`, `catalogo.html`, `servicios.html` y `contacto.html`.
-- Menú móvil funcional: el botón de hamburguesa no abría ningún panel; ahora despliega la navegación en pantallas chicas.
-- Formularios de contacto y de cita con validación básica y mensaje de confirmación en pantalla.
-- Botón de favoritos funcional en las tarjetas del catálogo.
-- Se renombró `innit.html` a `index.html` para que el sitio funcione como documento de inicio por defecto en cualquier servidor.
-- Se eliminaron clases y atributos sin efecto real (`full-width`, `docked`, `fill-1`, `data-weight="fill"`) y textos `alt` con placeholders sin completar (`{{DATA:IMAGE...}}`).
-- Textos `alt` traducidos al español para mantener consistencia con el resto del contenido.
+- Navegación unificada entre las cuatro páginas, menú móvil con cierre por Escape, enlaces internos y viewport desktop.
+- Inventario con filtros por marca, año y precio, buscador, paginación, estado vacío, vista rápida y galería.
+- Favoritos persistidos en `localStorage`, con `aria-pressed` y `aria-label` actualizados.
+- Formularios de contacto, cita y newsletter con validación accesible. Las confirmaciones aclaran que el envío es simulado.
+- Contenido visible aunque no se ejecuten los módulos ES (`file://` o sin JavaScript).
+- Imágenes locales para los recursos que devolvían 403 y `alt` descriptivo en todas las etiquetas `<img>`.
 
 ## Cómo verlo localmente
 
-Los archivos JavaScript usan módulos ES (`type="module"`), que los navegadores bloquean por política CORS si el HTML se abre directamente como archivo local (`file://`). Para que todo funcione hay que servir la carpeta con un servidor HTTP simple, por ejemplo:
+Los módulos ES necesitan un servidor HTTP. Por ejemplo:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-y luego abrir `http://localhost:8000` en el navegador.
+Después abrí `http://localhost:8000`.
+
+## Tests
+
+```bash
+node --test tests/*.test.js
+npm run check:imagenes
+```
+
+El workflow de GitHub Actions ejecuta ambos chequeos en cada push y pull request.
 
 ## Notas
 
-- El buscador, los filtros del catálogo y la paginación son elementos de presentación (sin lógica de filtrado real), ya que no hay una base de datos de vehículos detrás. Quedan como punto de partida para conectar a una API o a datos reales.
-- Las imágenes se siguen sirviendo desde URLs externas (`googleusercontent.com`) tal como venían en el proyecto original.
+- No hay backend: las citas, los mensajes y el newsletter no se envían a ningún servidor.
+- Algunas fotos del inventario siguen usando URLs públicas de `googleusercontent.com` que responden 200. Las cuatro URLs `/aida/AP1WR...` que devolvían 403 se reemplazaron por archivos en `img/`.
